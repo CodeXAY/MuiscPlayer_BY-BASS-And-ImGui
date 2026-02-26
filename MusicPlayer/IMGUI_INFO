@@ -1,0 +1,62 @@
+[Window][播放列表##ui.list]
+Pos=0,31
+Size=638,1030
+Collapsed=0
+DockId=0x00000007,0
+
+[Window][属性##ui.property]
+Pos=0,1063
+Size=638,443
+Collapsed=0
+DockId=0x00000008,0
+
+[Window][设置##ui.tools]
+Pos=1918,31
+Size=642,1475
+Collapsed=0
+DockId=0x00000004,0
+
+[Window][控制##ui.control]
+Pos=640,1211
+Size=1276,295
+Collapsed=0
+DockId=0x00000006,0
+
+[Window][##ui.view]
+Pos=640,31
+Size=1276,1178
+Collapsed=0
+DockId=0x00000005,0
+
+[Window][##ui.dock_window]
+Pos=0,0
+Size=2560,1506
+Collapsed=0
+
+[Window][Debug##Default]
+Pos=60,60
+Size=400,400
+Collapsed=0
+
+[Window][编辑##ui.editor]
+Pos=652,217
+Size=800,700
+Collapsed=0
+
+[Window][色彩调整]
+ViewportPos=863,266
+ViewportId=0xFFBF1C76
+Size=600,600
+Collapsed=0
+
+[Docking][Data]
+DockSpace       ID=0x729453EB Window=0xB53A5C96 Pos=0,65 Size=2560,1475 Split=X
+  DockNode      ID=0x00000001 Parent=0x729453EB SizeRef=249,700 Split=Y
+    DockNode    ID=0x00000007 Parent=0x00000001 SizeRef=249,488 Selected=0x986F06A0
+    DockNode    ID=0x00000008 Parent=0x00000001 SizeRef=249,210 Selected=0x386A7310
+  DockNode      ID=0x00000002 Parent=0x729453EB SizeRef=749,700 Split=X
+    DockNode    ID=0x00000003 Parent=0x00000002 SizeRef=497,700 Split=Y
+      DockNode  ID=0x00000005 Parent=0x00000003 SizeRef=497,558 HiddenTabBar=1 Selected=0x5D2F743C
+      DockNode  ID=0x00000006 Parent=0x00000003 SizeRef=497,140 Selected=0x52897B55
+    DockNode    ID=0x00000004 Parent=0x00000002 SizeRef=250,700 Selected=0x5CFE5557
+

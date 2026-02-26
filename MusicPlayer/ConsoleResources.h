@@ -1,0 +1,6 @@
+#ifndef CONSOLERESOURCES_H
+#define CONSOLERESOURCES_H
+
+
+
+#endif
